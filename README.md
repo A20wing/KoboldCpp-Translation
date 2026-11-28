@@ -22,10 +22,9 @@ Make sure you have a Userscript manager extension installed in your browser (sup
 
 * Recommended: **Tampermonkey** or **Violentmonkey**.
 
-#### Step 2: Download the Script
+#### Step 2: Download the Script (Scroll down to the bottom for direct download links 👇,
+or [click here to jump to the original repository](https://github.com/A20wing/personal-guides-and-notes/tree/main/01-Software-Usage-and-Guides_%E8%BD%AF%E4%BB%B6%E4%BD%BF%E7%94%A8%E7%BB%8F%E9%AA%8C%E5%92%8C%E6%94%BB%E7%95%A5/KoboldCpp-Guides%26Scripts_%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97%E4%B8%8E%E8%84%9A%E6%9C%AC/scripts) to find the source script files 📦)
 
-1. Locate the desired script file in this repository (e.g., koboldcpp-zh-CN.user.js).
-2. Click on the file, then click the **Raw** (or download) button in the top-right corner to save it locally.
 
 #### Step 3: Load into Tampermonkey
 
