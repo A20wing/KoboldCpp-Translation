@@ -20,7 +20,7 @@
 * 推荐安装 **Tampermonkey（篡改猴）** 或 **Violentmonkey（暴力猴）**。
 
 #### Step 2: 下载脚本（往下滑到最底下即可找到跳转下载链接👇⬇️
-或者 [点击这个一键跳转原仓库](https://github.com/A20wing/personal-guides-and-notes/tree/main/01-Software-Usage-and-Guides_%E8%BD%AF%E4%BB%B6%E4%BD%BF%E7%94%A8%E7%BB%8F%E9%AA%8C%E5%92%8C%E6%94%BB%E7%95%A5/KoboldCpp-Guides%26Scripts_%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97%E4%B8%8E%E8%84%9A%E6%9C%AC/scripts) to find the source script files 📦)
+或者 [点击这个一键跳转原仓库](https://github.com/A20wing/personal-guides-and-notes/tree/main/01-Software-Usage-and-Guides_%E8%BD%AF%E4%BB%B6%E4%BD%BF%E7%94%A8%E7%BB%8F%E9%AA%8C%E5%92%8C%E6%94%BB%E7%95%A5/KoboldCpp-Guides%26Scripts_%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97%E4%B8%8E%E8%84%9A%E6%9C%AC/scripts) 以查找脚本文件 📦)
 
 #### 第三步：加载到油猴
 
