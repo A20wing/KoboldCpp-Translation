@@ -37,7 +37,7 @@ Make sure you have a Userscript manager extension installed in your browser (sup
 #### Step 4: Launch and Enjoy
 
 1. Start your local KoboldCpp server.
-2. Open the default Web UI in your browser: http://localhost:5001/.
+2. Open the default Web UI in your browser: http://localhost:5001/
 3. Ensure the script is **Enabled** in your Tampermonkey Dashboard and refresh the page to see the translated interface.
 
 #### ⚙️ Custom Port Configuration
