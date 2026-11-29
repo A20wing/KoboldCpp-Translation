@@ -62,10 +62,8 @@ This project is open-sourced under the MIT License.
 > <details>
 > <summary>🎨 <b>### 🖼️ Full Chinese Localization Preview for KoboldCpp (Click to expand)</b></summary>
 > <br>
-> 
-> ![Preview](<img width="1920" height="1009" alt="Full Chinese Localization for KoboldCpp1" src="https://github.com/user-attachments/assets/de825439-1c11-496f-a0a5-1ace407388b4" />)
-> ![Preview](<img width="1920" height="1014" alt="Full Chinese Localization for KoboldCpp2" src="https://github.com/user-attachments/assets/9a4fb997-1089-41f3-9c8a-c951b0047eb4" />)
->
+> <img src="<img width="1920" height="1009" alt="Full Chinese Localization for KoboldCpp1" src="https://github.com/user-attachments/assets/b6c5848a-0dee-4120-8929-631bf3cdf199" />" width="100%">
+> <img src="<img width="1920" height="1014" alt="Full Chinese Localization for KoboldCpp2" src="https://github.com/user-attachments/assets/9a4fb997-1089-41f3-9c8a-c951b0047eb4" />" width="100%">
 > </details>
 
 
