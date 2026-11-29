@@ -55,8 +55,8 @@ javascript
 > [!NOTE]
 > ### 🖼️ 中文全量翻译koboldcpp效果图
 > 
-> <img src="https://github.com/user-attachments/assets/de825439-1c11-496f-a0a5-1ace407388b4" width="300">
-> <img src="https://github.com/user-attachments/assets/9a4fb997-1089-41f3-9c8a-c951b0047eb4" width="300">
+> <img src="https://github.com/user-attachments/assets/de825439-1c11-496f-a0a5-1ace407388b4" width="400">
+> <img src="https://github.com/user-attachments/assets/9a4fb997-1089-41f3-9c8a-c951b0047eb4" width="400">
 
 ## 🛠️ 自制工具：KoboldAI Lite 全量深度汉化脚本下载跳转
 > [!TIP]
