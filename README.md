@@ -59,9 +59,15 @@ KoboldCpp updates frequently. If you notice any untranslated options, UI layout 
 This project is open-sourced under the MIT License.
 
 > [!NOTE]
-> ### 🖼️ Preview: Full Chinese Localization for KoboldCpp
-> *<img width="1920" height="1009" alt="Full Chinese Localization for KoboldCpp1" src="https://github.com/user-attachments/assets/de825439-1c11-496f-a0a5-1ace407388b4" />*
-> *<img width="1920" height="1014" alt="Full Chinese Localization for KoboldCpp2" src="https://github.com/user-attachments/assets/9a4fb997-1089-41f3-9c8a-c951b0047eb4" />*
+> <details>
+> <summary>🎨 <b>### 🖼️ Full Chinese Localization Preview for KoboldCpp (Click to expand)</b></summary>
+> <br>
+> 
+> ![Preview](<img width="1920" height="1009" alt="Full Chinese Localization for KoboldCpp1" src="https://github.com/user-attachments/assets/de825439-1c11-496f-a0a5-1ace407388b4" />)
+> ![Preview](<img width="1920" height="1014" alt="Full Chinese Localization for KoboldCpp2" src="https://github.com/user-attachments/assets/9a4fb997-1089-41f3-9c8a-c951b0047eb4" />)
+>
+> </details>
+
 
 ## 🛠️ 自制工具：KoboldAI Lite 全量深度汉化脚本下载跳转
 > [!TIP]
